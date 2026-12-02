@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="mn"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Баримт бичгийн сан</title>
+<style>
+:root{--ink:#0d2049;--blue:#163eaa;--muted:#526382;--gold:#ffcc4d;--line:#dce5f3}*{box-sizing:border-box}body{margin:0;background:#eef3fa;color:var(--ink);font:16px system-ui,sans-serif}button,input,select{font:inherit}button,a,input,select{outline-offset:4px}header{background:white;border-bottom:1px solid var(--line)}.brand,main{max-width:1160px;margin:auto}.brand{min-height:82px;display:flex;gap:14px;align-items:center;padding:12px 24px}.mark{background:#133b9c;color:white;padding:12px 10px;border-radius:10px;font-weight:800;font-size:14px;border-bottom:3px solid var(--gold)}.brand small{display:block;color:var(--muted);margin-top:3px}main{padding:32px 24px 60px}.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;min-height:330px;padding:42px;border-radius:22px;background:radial-gradient(ellipse at 85% 58%,#285cd3 0%,transparent 53%),linear-gradient(115deg,#081a4b,#112f83);color:white}.hero>div:first-child{position:relative;z-index:1;max-width:560px}.hero h1{font-size:clamp(36px,5vw,62px);line-height:1.04;letter-spacing:-.055em;margin:0 0 16px}.hero p{line-height:1.55;color:#dbe6ff;margin:0 0 24px;max-width:365px}.primary{background:var(--gold);border:0;color:#111f40;font-weight:750;border-radius:10px;padding:13px 19px;cursor:pointer}.primary:hover{background:#ffdc76}.scene{position:absolute;right:6%;top:0;width:34%;height:100%;display:grid;place-items:center;perspective:720px;pointer-events:none}.ring{position:absolute;width:115%;aspect-ratio:1;border:1px solid #8db2ff55;border-radius:50%;transform:rotateX(63deg) rotateZ(-22deg);box-shadow:0 0 0 23px #b5cbff13,0 0 0 49px #b5cbff10,0 0 0 75px #b5cbff0e}.stack{width:157px;height:184px;position:relative;transform-style:preserve-3d;animation:float 7s ease-in-out infinite}.sheet{position:absolute;inset:0;border-radius:14px;border:1px solid #a8c6ff;background:linear-gradient(135deg,#f3f7ff,#6f9dff);box-shadow:7px 9px 1px #0c2975,12px 30px 45px #040f42aa;padding:22px;color:#102f78;font-weight:800;letter-spacing:.08em}.sheet:after{content:"";display:block;margin-top:23px;width:87%;height:52px;background:repeating-linear-gradient(to bottom,#1b48a872 0 4px,transparent 4px 16px)}.sheet:nth-child(1){transform:translate3d(47px,-31px,-62px);background:#5b85ef}.sheet:nth-child(2){transform:translate3d(23px,-15px,-31px);background:#ffcc4d}.sheet:nth-child(3){transform:translateZ(4px)}@keyframes float{0%,100%{transform:translateY(-9px) rotateX(16deg) rotateY(-26deg) rotateZ(-9deg)}50%{transform:translateY(10px) rotateX(24deg) rotateY(-13deg) rotateZ(-3deg)}}@media(prefers-reduced-motion:reduce){.stack{animation:none;transform:rotateY(-18deg) rotateZ(-7deg)}}.notice{color:var(--muted);margin:16px 4px 25px;font-size:14px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:24px}.panel h2{margin:0 0 16px;font-size:25px}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.tools input,.tools select{min-height:42px;border:1px solid #b8c9e2;background:white;border-radius:8px;color:var(--ink);padding:8px 12px}.tools input{flex:1 1 220px;min-width:0}.drop{display:block;padding:19px 14px;border:1px dashed #8da9df;border-radius:10px;text-align:center;background:#f4f8ff;color:#23478b;cursor:pointer}.drop.over{background:#dbe8ff}.drop:focus-within{outline:2px solid var(--blue)}.drop input{width:1px;height:1px;position:absolute;opacity:0}.status{min-height:24px;font-size:14px;color:#345077}.files{list-style:none;margin:0;padding:0}.files li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.files strong{display:block;overflow-wrap:anywhere}.files small{color:var(--muted)}.kind{font-size:12px;font-weight:800;padding:7px;border-radius:6px;background:#e7efff;color:#1844a5}.download{border:1px solid #b8c9e2;background:white;color:#163e94;border-radius:7px;padding:7px 11px;cursor:pointer}.empty{color:var(--muted)}@media(max-width:650px){main{padding:18px 14px}.brand{padding:10px 14px;font-size:14px}.hero{min-height:435px;align-items:flex-start;padding:25px}.scene{top:auto;bottom:5px;right:0;width:100%;height:158px;transform:scale(.65)}.panel{padding:15px}}
+header{border-top:4px solid #153787}.brand{min-height:108px;gap:18px}.brand>div{border-left:1px solid #cfd9eb;padding-left:18px}.brand strong{display:block;font-size:clamp(14px,2.1vw,19px);letter-spacing:.025em;text-transform:uppercase}.brand small{font-size:14px;margin-top:6px}.mark{border-radius:4px;border-bottom:0;background:#153787}.hero{min-height:285px}.sections{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.sections button{border:1px solid #c8d5e9;border-radius:8px;background:white;color:var(--ink);padding:9px 12px;cursor:pointer}.sections button[aria-pressed=true]{background:#163eaa;border-color:#163eaa;color:white}.capacity{margin:14px 0 0;color:var(--muted);font-size:14px;line-height:1.6}.capacity strong{color:var(--ink)}.capacity meter{display:block;width:100%;height:13px;margin-top:6px}.upload-target{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 9px;color:var(--muted);font-size:14px}.upload-target select{border:1px solid #c8d5e9;border-radius:6px;background:white;color:var(--ink);padding:6px}@media(max-width:650px){.brand{gap:10px}.brand>div{padding-left:10px}.brand img{width:48px}.hero{min-height:410px}}</style>
+<header><div class="brand"><span class="mark" id="brandFallback">ТЦҮЗГ</span><img id="brandLogo" hidden width="64" height="56" style="object-fit:contain" alt="ТЦҮЗГ-ын лого"><div><strong>Төрийн цахим үйлчилгээний зохицуулалтын газар</strong><small>Цахим ур чадвар, олон нийттэй харилцах газар</small></div></div></header>
+<main><section class="hero"><div><h1>Баримт бичгийн сан</h1><p>Ажлын файлуудаа байршуулж, нэр болон төрлөөр нь хайж татаарай.</p><button class="primary" id="upload">Файл байршуулах</button></div><div class="scene" aria-hidden="true"><div class="ring"></div><div class="stack"><div class="sheet"></div><div class="sheet"></div><div class="sheet">ФАЙЛЫН САН</div></div></div></section>
+<p class="notice">Туршилтын хувилбар · Файлууд энэ төхөөрөмж дээрх браузерын хадгалалтад байна. Браузерын өгөгдлийг цэвэрлэвэл файлууд устаж болно.</p>
+<section class="panel"><h2 id="sectionTitle">Бүх файл</h2><nav class="sections" id="sections" aria-label="Файлын хэсгүүд"></nav><div class="tools"><input type="search" id="query" aria-label="Файлын нэрээр хайх" placeholder="Файлын нэрээр хайх"><select id="filter" aria-label="Файлын төрлөөр шүүх"><option value="">Бүх төрөл</option><option>Word</option><option>Excel</option><option>PowerPoint</option><option>PDF</option><option>Зураг</option><option>Бусад</option></select></div>
+<label class="upload-target">Байршуулах хэсэг <select id="destination"></select></label><label class="drop" id="drop">Файлуудаа энд чирэх эсвэл сонгох<input type="file" id="picker" multiple></label><p class="capacity"><strong>Нэг файл 50 МБ хүртэл.</strong> Бүх хэсэг нийлээд 500 МБ эсвэл 1,000 файл хүртэл. Браузерын сул зай бага бол багтаамж үүнээс бага байж болно.<br><span id="usage">Хадгалалтын мэдээллийг уншиж байна…</span><meter id="space" min="0" max="500000000" value="0" aria-label="Ашигласан хадгалалтын хэмжээ"></meter></p><p class="status" id="status" role="status"></p><ul class="files" id="files"></ul><p class="empty" id="empty"></p></section></main>
+<script>
+const element = id => document.getElementById(id);
+const logo = element('brandLogo');
+logo.onload = () => { logo.hidden = false; element('brandFallback').hidden = true; };
+logo.src = 'https://cdn.gov.mn/public/cb18100b-c7d8-4f66-8be3-51aa97c850ec_%D0%A2%D2%AE%D0%97%D0%93%20%D1%85%D3%A9%D1%85%20%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%B6%D0%B8%D0%B3.png';
+const picker = element('picker');
+const drop = element('drop');
+const status = element('status');
+const list = element('files');
+const query = element('query');
+const filter = element('filter');
+const date = new Intl.DateTimeFormat('mn-MN', {dateStyle:'medium'});
+const sections = ['Тайлан', 'Төлөвлөгөө', 'Сургалт', '7 хоногийн тайлан', 'Ангилаагүй'];
+const maxFileSize = 50_000_000;
+const maxLibrarySize = 500_000_000;
+const maxFileCount = 1_000;
+const destination = element('destination');
+let currentSection = '';
+let records = [];
+let queue = Promise.resolve();
+const database = new Promise((resolve, reject) => {
+  const request = indexedDB.open('ragds-library-prototype', 1);
+  request.onupgradeneeded = () => request.result.createObjectStore('files', {autoIncrement:true, keyPath:'id'});
+  request.onsuccess = () => resolve(request.result);
+  request.onerror = () => reject(request.error);
+});
+async function transact(mode, operation) {
+  const db = await database;
+  return new Promise((resolve, reject) => {
+    const transaction = db.transaction('files', mode);
+    const request = operation(transaction.objectStore('files'));
+    transaction.oncomplete = () => resolve(request?.result);
+    transaction.onabort = () => reject(transaction.error);
+  });
+}
+function category(name) {
+  const extension = name.split('.').pop().toLowerCase();
+  if (/^(docx?|odt|rtf)$/.test(extension)) return 'Word';
+  if (/^(xlsx?|xlsm|csv|tsv|ods)$/.test(extension)) return 'Excel';
+  if (/^(pptx?|odp)$/.test(extension)) return 'PowerPoint';
+  if (extension === 'pdf') return 'PDF';
+  if (/^(png|jpe?g|gif|webp|svg|heic)$/.test(extension)) return 'Зураг';
+  return 'Бусад';
+}
+function size(bytes) {
+  if (bytes < 1000) return bytes + ' Б';
+  if (bytes < 1000000) return (bytes / 1000).toFixed(1) + ' КБ';
+  return (bytes / 1000000).toFixed(1) + ' МБ';
+}
+function part(tag, value, className = '') {
+  const node = document.createElement(tag);
+  node.className = className;
+  node.textContent = value;
+  return node;
+}
+async function download(record) {
+  try {
+    const stored = await transact('readonly', store => store.get(record.id));
+    if (!stored) throw Error('Missing file');
+    const url = URL.createObjectURL(stored.file);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = record.name;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  } catch {
+    status.textContent = 'Файлыг татаж чадсангүй.';
+  }
+}
+function render() {
+  const used = records.reduce((total, record) => total + record.size, 0);
+  element('usage').textContent = size(used) + ' / 500 МБ · ' + records.length + ' / 1,000 файл';
+  element('space').value = used;
+  const term = query.value.trim().toLocaleLowerCase('mn');
+  const visible = records.filter(record => record.name.toLocaleLowerCase('mn').includes(term) &&
+    (!filter.value || category(record.name) === filter.value) &&
+    (!currentSection || record.section === currentSection));
+  list.replaceChildren();
+  element('empty').textContent = visible.length ? '' : records.length ? 'Тохирох файл олдсонгүй.' : 'Санд файл байхгүй байна.';
+  for (const record of visible) {
+    const row = document.createElement('li');
+    const details = document.createElement('div');
+    details.append(part('strong', record.name), part('small', record.section + ' · ' + size(record.size) + ' · ' + date.format(record.added)));
+    const button = part('button', 'Татах', 'download');
+    button.setAttribute('aria-label', record.name + ' татах');
+    button.onclick = () => download(record);
+    row.append(part('span', category(record.name), 'kind'), details, button);
+    list.append(row);
+  }
+}
+async function refresh() {
+  const db = await database;
+  records = await new Promise((resolve, reject) => {
+    const transaction = db.transaction('files');
+    const request = transaction.objectStore('files').openCursor(null, 'prev');
+    const result = [];
+    request.onsuccess = () => {
+      const cursor = request.result;
+      if (!cursor) return;
+      const {id, name, size, added} = cursor.value;
+      result.push({id, name, size, added, section:cursor.value.section || 'Ангилаагүй'});
+      cursor.continue();
+    };
+    transaction.oncomplete = () => resolve(result);
+    transaction.onabort = () => reject(transaction.error);
+  });
+  render();
+}
+async function saveBatch(files, section) {
+  const db = await database;
+  const incomingSize = files.reduce((total, file) => total + file.size, 0);
+  return new Promise((resolve, reject) => {
+    const transaction = db.transaction('files', 'readwrite');
+    const store = transaction.objectStore('files');
+    const cursorRequest = store.openCursor();
+    let count = 0;
+    let bytes = 0;
+    let result = '';
+    cursorRequest.onsuccess = () => {
+      const cursor = cursorRequest.result;
+      if (cursor) {
+        count += 1;
+        bytes += cursor.value.size;
+        cursor.continue();
+        return;
+      }
+      if (count + files.length > maxFileCount || bytes + incomingSize > maxLibrarySize) {
+        result = 'Эдгээр файлыг нэмбэл сангийн 500 МБ эсвэл 1,000 файлын хязгаар хэтэрнэ. Цөөн файл сонгоно уу.';
+        return;
+      }
+      for (const file of files) {
+        store.add({file, name:file.name, size:file.size, added:Date.now(), section});
+      }
+    };
+    transaction.oncomplete = () => resolve(result);
+    transaction.onabort = () => reject(transaction.error);
+  });
+}
+function add(files) {
+  if (!files.length) return;
+  const section = destination.value;
+  const oversized = files.find(file => file.size > maxFileSize);
+  if (oversized) {
+    status.textContent = oversized.name + ' файл 50 МБ-аас их байна. Сонголтоо шинэчилнэ үү.';
+    return;
+  }
+  queue = queue.then(async () => {
+    status.textContent = 'Файл хадгалж байна…';
+    try {
+      const issue = await saveBatch(files, section);
+      if (issue) {
+        status.textContent = issue;
+        return;
+      }
+    } catch {
+      status.textContent = 'Файл хадгалж чадсангүй. Браузерын хадгалалтын зайг шалгана уу.';
+      return;
+    }
+    try {
+      await refresh();
+      status.textContent = '«' + section + '» хэсэгт ' + files.length + ' файл байршууллаа.';
+    } catch {
+      status.textContent = 'Файлууд хадгалагдсан. Жагсаалтыг харахын тулд хуудсаа сэргээнэ үү.';
+    }
+  });
+}
+for (const section of sections) destination.add(new Option(section, section));
+destination.value = 'Ангилаагүй';
+const navigation = element('sections');
+for (const section of ['', ...sections]) {
+  const button = part('button', section || 'Бүх файл');
+  button.setAttribute('aria-pressed', String(!section));
+  button.onclick = () => {
+    currentSection = section;
+    destination.value = section || 'Ангилаагүй';
+    element('sectionTitle').textContent = section || 'Бүх файл';
+    for (const tab of navigation.children) tab.setAttribute('aria-pressed', String(tab === button));
+    render();
+  };
+  navigation.append(button);
+}
+element('upload').onclick = () => picker.click();
+picker.onchange = () => { add(Array.from(picker.files)); picker.value = ''; };
+query.oninput = render;
+filter.onchange = render;
+drop.ondragover = event => { event.preventDefault(); drop.classList.add('over'); };
+drop.ondragleave = () => drop.classList.remove('over');
+drop.ondrop = event => {
+  event.preventDefault();
+  drop.classList.remove('over');
+  add(Array.from(event.dataTransfer.files));
+};
+refresh().catch(() => { status.textContent = 'Браузерын хадгалалтыг нээж чадсангүй.'; });
+</script></html>
